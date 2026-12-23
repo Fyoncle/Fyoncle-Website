@@ -376,9 +376,13 @@ const links = [
     transform: translateY(-2px);
   }
 
-  .artstation-link:hover .artstation-image img,
-  .artstation-link:focus-visible .artstation-image img {
-    transform: scale(1.01);
+  .artstation-label .link-icon {
+    transition: filter 0.15s;
+  }
+
+  .artstation-link:hover .artstation-label .link-icon,
+  .artstation-link:focus-visible .artstation-label .link-icon {
+    filter: brightness(0);
   }
 
   .link-button {
